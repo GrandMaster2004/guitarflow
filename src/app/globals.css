@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core palette — deep night with violet/cyan energy and amber warmth */
+  --color-bg: #07070e;
+  --color-bg-soft: #0b0b16;
+  --color-surface: #11111f;
+  --color-surface-raised: #171728;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.16);
+
+  --color-primary: #8b5cf6;
+  --color-primary-soft: #a78bfa;
+  --color-primary-deep: #6d28d9;
+  --color-secondary: #22d3ee;
+  --color-accent: #fbbf24;
+  --color-success: #34d399;
+  --color-danger: #fb7185;
+
+  --color-ink: #f4f4f8;
+  --color-ink-soft: #b8b8cc;
+  --color-ink-faint: #71718c;
+
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 1.25rem;
+
+  --animate-pulse-glow: pulse-glow 2.4s ease-in-out infinite;
+  --animate-float: float 5s ease-in-out infinite;
+
+  @keyframes pulse-glow {
+    0%,
+    100% {
+      opacity: 0.6;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Native controls (inputs, scrollbars, autofill) render dark. */
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+/* Ambient background glow behind everything.
+   background-image only — the `background` shorthand would reset
+   background-color and lose the dark base the whole theme sits on. */
+.app-ambient {
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(ellipse 60% 40% at 15% -5%, rgba(139, 92, 246, 0.14), transparent 60%),
+    radial-gradient(ellipse 50% 35% at 90% 0%, rgba(34, 211, 238, 0.08), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 50% 110%, rgba(109, 40, 217, 0.1), transparent 65%);
+}
+
+/* Glass card */
+@utility glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+}
+
+@utility glass-raised {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+@utility text-gradient {
+  background: linear-gradient(120deg, #a78bfa 0%, #8b5cf6 35%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient-warm {
+  background: linear-gradient(120deg, #fbbf24 0%, #fb7185 60%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(139, 92, 246, 0.35) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Focus rings for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.4);
+}
