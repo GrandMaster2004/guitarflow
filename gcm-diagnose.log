@@ -1,0 +1,216 @@
+﻿Diagnose log at 2026-08-01T03:06:06Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.4.1
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\gondy
+CLAUDE_CODE_CHILD_SESSION=1
+COMPUTERNAME=GRANDMASTER
+DriverData=C:\Windows\System32\Drivers\DriverData
+GIT_TRACE2_PARENT_SID=53862538-496b-42d0-a1f3-d21d9d8ef08c
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\gondy\OneDrive
+ChocolateyLastPathUpdate=133490204339059605
+VSCODE_HANDLES_UNCAUGHT_ERRORS=true
+CLAUDECODE=1
+VSCODE_L10N_BUNDLE_LOCATION=
+TMP=C:\Users\gondy\AppData\Local\Temp
+CLAUDE_CODE_EXECPATH=C:\Users\gondy\.vscode\extensions\anthropic.claude-code-2.1.220-win32-x64\resources\native-binary\claude.exe
+PROCESSOR_REVISION=6801
+USERDOMAIN=GRANDMASTER
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW
+RLM_DIAGNOSTICS=C:\Users\gondy\AppData\Local\Temp\NetSim\rlminfo
+CLAUDE_CODE_ENABLE_TASKS=0
+CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING=true
+PROCESSOR_LEVEL=23
+PWD=C:/Users/gondy/OneDrive/Desktop/guitarFlow-feature-tuner-chord-identifier/guitarFlow-feature-tuner-chord-identifier
+CLAUDE_EFFORT=high
+LOCALAPPDATA=C:\Users\gondy\AppData\Local
+MSYSTEM=MINGW64
+SHLVL=1
+PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+GIT_EDITOR=true
+PROGRAMFILES=C:\Program Files (x86)
+ProgramData=C:\ProgramData
+CLAUDE_CODE_ENTRYPOINT=claude-vscode
+ProgramFiles(x86)=C:\Program Files (x86)
+SYSTEMROOT=C:\WINDOWS
+AI_AGENT=claude-code_2-1-220_agent
+COPILOT_OTEL_FILE_EXPORTER_PATH=\\.\nul
+NUMBER_OF_PROCESSORS=12
+VBOX_HWVIRTEX_IGNORE_SVM_IN_USE=1
+COREPACK_ENABLE_AUTO_PIN=0
+NoDefaultCurrentDirectoryInExePath=1
+SYSTEMDRIVE=C:
+PSModulePath=%ProgramFiles%\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files\Microsoft SQL Server\170\Tools\PowerShell\Modules\
+PUBLIC=C:\Users\Public
+VSCODE_NLS_CONFIG={"userLocale":"en-us","osLocale":"en-gb","resolvedLanguage":"en","defaultMessagesFile":"C:\\Users\\gondy\\AppData\\Local\\Programs\\Microsoft VS Code\\e4c7e7b1d6\\resources\\app\\out\\nls.messages.json","locale":"en-us","availableLanguages":{}}
+SUMO_HOME=C:\Program Files (x86)\Eclipse\Sumo\
+VSCODE_ESM_ENTRYPOINT=vs/workbench/api/node/extensionHostProcess
+CLAUDE_CODE_SESSION_ID=5af90218-a18c-4d5b-a56c-d7bd8987d4fe
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_14084_JNRIHPGUPDUTMEJV
+PLINK_PROTOCOL=ssh
+PYTHONPATH=C:\Program Files (x86)\Eclipse\Sumo\tools\
+MSYS=disable_pcon
+PATH=C:\Users\gondy\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\gondy\bin;C:\Python313\Scripts;C:\Python313;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\MinGW\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-22\bin;C:\Program Files (x86)\Eclipse\Sumo\bin;C:\Program Files (x86)\Eclipse\Sumo\tools;C:\Program Files\dotnet;C:\Program Files (x86)\cloudflared;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn;C:\Program Files\Microsoft SQL Server\170\Tools\Binn;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn;C:\Program Files\Microsoft SQL Server\170\DTS\Binn;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\xampp\php;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Users\gondy\AppData\Local\Programs\Python\Python312\Scripts;C:\Users\gondy\AppData\Local\Programs\Python\Python312;C:\Users\gondy\AppData\Local\Microsoft\WindowsApps;C:\Users\gondy\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\gondy\AppData\Local\GitHubDesktop\bin;C:\Python37;C:\Program Files\heroku\bin;C:\Users\gondy\AppData\Local\Programs\Ollama;D:\cursor\resources\app\bin;C:\Users\gondy\AppData\Roaming\npm;C:\Users\gondy\AppData\Local\Microsoft\WindowsApps;C:\Users\gondy\AppData\Local\Microsoft\WinGet\Packages\Ngrok.Ngrok_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl
+ChocolateyInstall=C:\ProgramData\chocolatey
+APPDATA=C:\Users\gondy\AppData\Roaming
+VSCODE_IPC_HOOK=\\.\pipe\d7c8360a-1.131.0-main-sock
+MXC_BIN_DIR=c:\Users\gondy\AppData\Local\Programs\Microsoft VS Code\e4c7e7b1d6\resources\app\node_modules.asar.unpacked\@microsoft\mxc-sdk\bin
+PROCESSOR_ARCHITEW6432=AMD64
+TERM=xterm-256color
+INTEL_DEV_REDIST=C:\Program Files (x86)\Common Files\Intel\Shared Libraries\
+SHELL=C:\Program Files\Git\bin\bash.exe
+HOME=C:\Users\gondy
+COMSPEC=C:\WINDOWS\system32\cmd.exe
+EXEPATH=C:\Program Files\Git\bin
+LOGONSERVER=\\GRANDMASTER
+VSCODE_CWD=C:\WINDOWS\system32
+APPLICATION_INSIGHTS_NO_STATSBEAT=true
+MCP_CONNECTION_NONBLOCKING=true
+COMMONPROGRAMFILES=C:\Program Files (x86)\Common Files
+USERDOMAIN_ROAMINGPROFILE=GRANDMASTER
+CLAUDE_AGENT_SDK_VERSION=0.3.220
+CommonProgramW6432=C:\Program Files\Common Files
+HOMEDRIVE=C:
+VSCODE_CODE_CACHE_PATH=C:\Users\gondy\AppData\Roaming\Code\CachedData\e4c7e7b1d6d060162f4aa7f8225271b67ce1df75
+VSCODE_PID=14084
+ELECTRON_RUN_AS_NODE=1
+USERNAME=gondy
+MIC_LD_LIBRARY_PATH=C:\Program Files (x86)\Common Files\Intel\Shared Libraries\compiler\lib\mic
+WINDIR=C:\WINDOWS
+PROCESSOR_ARCHITECTURE=x86
+USERPROFILE=C:\Users\gondy
+OS=Windows_NT
+ProgramW6432=C:\Program Files
+TEMP=C:\Users\gondy\AppData\Local\Temp
+CLAUDE_PID=7208
+VSCODE_CRASH_REPORTER_PROCESS_TYPE=extensionHost
+_=C:/Program Files/Git/mingw64/bin/git-credential-manager.exe
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\gondy\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\gondy\AppData\Local\Temp\f25e4e0da51b74dec6492211'... OK
+Reading from temporary file 'C:\Users\gondy\AppData\Local\Temp\f25e4e0da51b74dec6492211'... OK
+Deleting temporary file 'C:\Users\gondy\AppData\Local\Temp\f25e4e0da51b74dec6492211'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\gondy
+UserDataDirectoryPath: C:\Users\gondy\.gcm
+GetCurrentDirectory(): C:\Users\gondy\OneDrive\Desktop\guitarFlow-feature-tuner-chord-identifier\guitarFlow-feature-tuner-chord-identifier
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:56679/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.43.0.windows.1'
+Locating current repository... OK
+Git repository at 'C:/Users/gondy/OneDrive/Desktop/guitarFlow-feature-tuner-chord-identifier/guitarFlow-feature-tuner-chord-identifier/.git'
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=openssl
+file:C:/Program Files/Git/etc/gitconfig	http.sslcainfo=C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/gondy/.gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Users/gondy/.gitconfig	filter.lfs.required=true
+file:C:/Users/gondy/.gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Users/gondy/.gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Users/gondy/.gitconfig	user.email=yash.slasheasy@gmail.com
+file:C:/Users/gondy/.gitconfig	user.name=slasheasy360
+file:C:/Users/gondy/.gitconfig	credential.helper=manager
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/GrandMaster2004/guitarflow.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\gondy\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\gondy\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+

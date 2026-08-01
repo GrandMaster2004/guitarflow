@@ -10,19 +10,17 @@
  */
 
 import { useEffect, useRef } from "react";
-import { detectPitch, type PitchResult } from "@/lib/audio/pitch";
+import { detectPitch } from "@/lib/audio/pitch";
 
 export interface PitchDetectionOptions {
   /** Minimum ms between detections. Default 40 (~25 FPS). */
   intervalMs?: number;
-  /** Frames with clarity below this are reported as null. Default 0.5. */
-  minClarity?: number;
 }
 
 export function usePitchDetection(
   analyser: AnalyserNode | null,
   sampleRate: number,
-  onFrame: (result: PitchResult | null) => void,
+  onFrame: (frequency: number | null) => void,
   options: PitchDetectionOptions = {}
 ): void {
   const onFrameRef = useRef(onFrame);
@@ -37,12 +35,11 @@ export function usePitchDetection(
     let last = 0;
     const loop = (t: number) => {
       raf = requestAnimationFrame(loop);
-      const { intervalMs = 40, minClarity = 0.5 } = optionsRef.current;
+      const { intervalMs = 40 } = optionsRef.current;
       if (t - last < intervalMs) return;
       last = t;
       analyser.getFloatTimeDomainData(buf);
-      const result = detectPitch(buf, sampleRate);
-      onFrameRef.current(result !== null && result.clarity >= minClarity ? result : null);
+      onFrameRef.current(detectPitch(buf, sampleRate));
     };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
