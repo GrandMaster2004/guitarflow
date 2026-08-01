@@ -29,3 +29,6 @@ next-env.d.ts
 # local database (users live here)
 /.data
 
+# credential manager diagnostics
+gcm-diagnose.log
+
