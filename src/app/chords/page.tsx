@@ -8,7 +8,6 @@ import { chordSymbol, prefersFlat } from "@/lib/music/theory";
 import { Button, Card, EmptyState, PageHeader, Segmented } from "@/components/ui";
 import { useSettingsStore } from "@/store/settings";
 import { ChordCard } from "@/components/chord-library/ChordCard";
-import { KeyChordsHelper } from "@/components/chord-library/KeyChordsHelper";
 import { RootPills } from "@/components/chord-library/RootPills";
 import { useMounted } from "@/components/chord-library/useMounted";
 
@@ -139,15 +138,6 @@ export default function ChordLibraryPage() {
             </div>
           </div>
         </Card>
-      </motion.section>
-
-      <motion.section
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.4, ease: "easeOut", delay: 0.12 }}
-        className="mt-5"
-      >
-        <KeyChordsHelper />
       </motion.section>
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-2">

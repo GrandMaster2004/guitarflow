@@ -147,7 +147,7 @@ export function Toggle({
       <motion.span
         animate={{ x: checked ? 20 : 2 }}
         transition={{ type: "spring", stiffness: 500, damping: 32 }}
-        className="absolute top-0.5 h-5 w-5 rounded-full bg-white shadow"
+        className="absolute left-0 top-0.5 h-5 w-5 rounded-full bg-white shadow"
       />
     </button>
   );
